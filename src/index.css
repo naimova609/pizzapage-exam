@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+
+.main {
+  font-family: "Playwrite US Modern", cursive;
+  font-weight: bold;
+}
+
+  .main1 {
+    background-image: url('{rectangle13}');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 40vh;
+    text-align: center;
+    margin: 40px;
+    color: white;
+  }
+  .main2   {
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 40vh;
+    width: 100%;
+    color: white;
+  }
